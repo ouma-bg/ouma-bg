@@ -1,7 +1,5 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg?v=portfolio-original-20261216"><img src="assets/banner-light.svg?v=portfolio-original-20261216" width="100%" alt="Oumaima Baghadi — Software, AI and DevOps"></picture>
 
-<img align="right" src="assets/oumaima-baghadi.jpeg" width="120" height="120" alt="Oumaima Baghadi — professional portrait">
-
 ### Hi, I’m Oumaima.
 
 **ISIC engineering student at ENSA El Jadida.**  
@@ -12,7 +10,6 @@ AI & Data Science · Software Engineering · Cloud & DevOps
 
 <p><a href="https://www.linkedin.com/in/oumaima-baghadi-874132300/"><img src="assets/linkedin-button.svg?v=portfolio-original-20261216" width="145" alt="LinkedIn"></a> <a href="https://ouma-bg.github.io/"><img src="assets/portfolio-button.svg?v=portfolio-original-20261216" width="145" alt="Portfolio"></a> <a href="mailto:oumaimabaghadi@gmail.com"><img src="assets/contact-button.svg?v=portfolio-original-20261216" width="145" alt="Contact by email"></a></p>
 
-<br clear="right">
 <img src="assets/divider.svg?v=portfolio-original-20261216" width="100%" alt="">
 
 ### My toolkit
