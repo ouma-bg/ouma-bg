@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="Oumaima Baghadi — Software, AI and DevOps"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg?v=portfolio-original-20261216"><img src="assets/banner-light.svg?v=portfolio-original-20261216" width="100%" alt="Oumaima Baghadi — Software, AI and DevOps"></picture>
 
 <img align="right" src="assets/oumaima-baghadi.jpeg" width="120" height="120" alt="Oumaima Baghadi — professional portrait">
 
@@ -10,10 +10,10 @@ I turn ideas into APIs, thoughtful interfaces and practical AI prototypes.
 **Looking for a final-year internship · PFE 2027**  
 AI & Data Science · Software Engineering · Cloud & DevOps
 
-<p><a href="https://www.linkedin.com/in/oumaima-baghadi-874132300/"><img src="assets/linkedin-button.svg" width="145" alt="LinkedIn"></a> <a href="https://ouma-bg.github.io/"><img src="assets/portfolio-button.svg" width="145" alt="Portfolio"></a> <a href="mailto:oumaimabaghadi@gmail.com"><img src="assets/contact-button.svg" width="145" alt="Contact by email"></a></p>
+<p><a href="https://www.linkedin.com/in/oumaima-baghadi-874132300/"><img src="assets/linkedin-button.svg?v=portfolio-original-20261216" width="145" alt="LinkedIn"></a> <a href="https://ouma-bg.github.io/"><img src="assets/portfolio-button.svg?v=portfolio-original-20261216" width="145" alt="Portfolio"></a> <a href="mailto:oumaimabaghadi@gmail.com"><img src="assets/contact-button.svg?v=portfolio-original-20261216" width="145" alt="Contact by email"></a></p>
 
 <br clear="right">
-<img src="assets/divider.svg" width="100%" alt="">
+<img src="assets/divider.svg?v=portfolio-original-20261216" width="100%" alt="">
 
 ### My toolkit
 
@@ -29,23 +29,23 @@ AI & Data Science · Software Engineering · Cloud & DevOps
 
 <sub>Tools used across my projects; proficiency varies with project experience.</sub>
 
-<img src="assets/divider.svg" width="100%" alt="">
+<img src="assets/divider.svg?v=portfolio-original-20261216" width="100%" alt="">
 
 ### Selected work
 
 <table>
-<tr><td width="50%"><a href="https://github.com/ouma-bg/talents-associate-ai-recruitment"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/talents-associate-ai-recruitment-dark.svg"><img src="assets/projects/talents-associate-ai-recruitment-light.svg" width="100%" alt="Talents Associate — view repository"></picture></a></td><td width="50%"><a href="https://github.com/ouma-bg/aurelia-jewelry"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/aurelia-jewelry-dark.svg"><img src="assets/projects/aurelia-jewelry-light.svg" width="100%" alt="Aurélia Jewelry — view repository"></picture></a></td></tr>
-<tr><td width="50%"><a href="https://github.com/ouma-bg/mon-projet-devops"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/mon-projet-devops-dark.svg"><img src="assets/projects/mon-projet-devops-light.svg" width="100%" alt="DevOps Delivery — view repository"></picture></a></td><td width="50%"><a href="https://github.com/ouma-bg/tp8-studentapi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/tp8-studentapi-dark.svg"><img src="assets/projects/tp8-studentapi-light.svg" width="100%" alt="Student REST API — view repository"></picture></a></td></tr>
-<tr><td width="50%"><a href="https://github.com/ouma-bg/tp16-spring-boot-monitoring-logging"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/tp16-spring-boot-monitoring-logging-dark.svg"><img src="assets/projects/tp16-spring-boot-monitoring-logging-light.svg" width="100%" alt="Observability Lab — view repository"></picture></a></td><td width="50%"><a href="https://github.com/ouma-bg/inventory-management"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/inventory-management-dark.svg"><img src="assets/projects/inventory-management-light.svg" width="100%" alt="Inventory Management — view repository"></picture></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/ouma-bg/talents-associate-ai-recruitment"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/talents-associate-ai-recruitment-dark.svg?v=portfolio-original-20261216"><img src="assets/projects/talents-associate-ai-recruitment-light.svg?v=portfolio-original-20261216" width="100%" alt="Talents Associate — view repository"></picture></a></td><td width="50%"><a href="https://github.com/ouma-bg/aurelia-jewelry"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/aurelia-jewelry-dark.svg?v=portfolio-original-20261216"><img src="assets/projects/aurelia-jewelry-light.svg?v=portfolio-original-20261216" width="100%" alt="Aurélia Jewelry — view repository"></picture></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/ouma-bg/mon-projet-devops"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/mon-projet-devops-dark.svg?v=portfolio-original-20261216"><img src="assets/projects/mon-projet-devops-light.svg?v=portfolio-original-20261216" width="100%" alt="DevOps Delivery — view repository"></picture></a></td><td width="50%"><a href="https://github.com/ouma-bg/tp8-studentapi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/tp8-studentapi-dark.svg?v=portfolio-original-20261216"><img src="assets/projects/tp8-studentapi-light.svg?v=portfolio-original-20261216" width="100%" alt="Student REST API — view repository"></picture></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/ouma-bg/tp16-spring-boot-monitoring-logging"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/tp16-spring-boot-monitoring-logging-dark.svg?v=portfolio-original-20261216"><img src="assets/projects/tp16-spring-boot-monitoring-logging-light.svg?v=portfolio-original-20261216" width="100%" alt="Observability Lab — view repository"></picture></a></td><td width="50%"><a href="https://github.com/ouma-bg/inventory-management"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/inventory-management-dark.svg?v=portfolio-original-20261216"><img src="assets/projects/inventory-management-light.svg?v=portfolio-original-20261216" width="100%" alt="Inventory Management — view repository"></picture></a></td></tr>
 </table>
 
 [More AI & mobile demonstrations](https://ouma-bg.github.io/#projets) · Some source repositories are private.
 
-<img src="assets/divider.svg" width="100%" alt="">
+<img src="assets/divider.svg?v=portfolio-original-20261216" width="100%" alt="">
 
 ### GitHub, in numbers
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="49%" alt="GitHub public repository, star and fork counts"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" width="49%" alt="Languages by bytes in public repositories"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=portfolio-original-20261216"><img src="assets/stats-light.svg?v=portfolio-original-20261216" width="49%" alt="GitHub public repository, star and fork counts"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg?v=portfolio-original-20261216"><img src="assets/languages-light.svg?v=portfolio-original-20261216" width="49%" alt="Languages by bytes in public repositories"></picture></p>
 
 <sub>Real public repository data, refreshed weekly by GitHub Actions. Language share measures code volume, not proficiency.</sub>
 

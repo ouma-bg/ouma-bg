@@ -1,0 +1,19 @@
+{
+  "inspiration": "Read-only reference: original portfolio at a32e715d1eac48d6de853527c7434dfd382251a3",
+  "light": {
+    "background": "#faf8f4",
+    "surface": "#fffdf9",
+    "ink": "#352722",
+    "rose": "#cf797e",
+    "pink": "#eaaaaa",
+    "line": "#e9b5b4"
+  },
+  "dark": {
+    "background": "#1C1715",
+    "surface": "#2B2220",
+    "ink": "#F5F0E9",
+    "rose": "#CE888C",
+    "line": "#765451"
+  },
+  "scope": "Profile repository only; portfolio is unchanged."
+}
