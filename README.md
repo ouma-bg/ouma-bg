@@ -1,64 +1,55 @@
-<p align="center"><img src="assets/banner.svg" width="100%" alt="Oumaima Baghadi — AI, Software Engineering, Cloud and DevOps — PFE 2027"></p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="Oumaima Baghadi — Software, AI and DevOps"></picture>
 
-I'm **Oumaima Baghadi**, an Information and Communication Systems (ISIC) engineering student at **ENSA El Jadida**. I build backend APIs, web applications and AI prototypes, with an interest in taking software from implementation to deployment.
+<img align="right" src="assets/oumaima-baghadi.jpeg" width="120" height="120" alt="Oumaima Baghadi — professional portrait">
 
-**Seeking a final-year engineering internship (PFE) in 2027**, in AI, Data Science, Software Engineering, Cloud or DevOps.
+### Hi, I’m Oumaima.
 
-[Portfolio](https://ouma-bg.github.io/) · [LinkedIn](https://www.linkedin.com/in/oumaima-baghadi-874132300/) · [Email](mailto:oumaimabaghadi@gmail.com)
+**ISIC engineering student at ENSA El Jadida.**  
+I turn ideas into APIs, thoughtful interfaces and practical AI prototypes.
 
-## About me
+**Looking for a final-year internship · PFE 2027**  
+AI & Data Science · Software Engineering · Cloud & DevOps
 
-- Engineering cycle in ISIC at ENSA El Jadida, 2024–2027.
-- Project work spans Java and Python APIs, React interfaces, retrieval-augmented generation and image classification prototypes.
-- I explore reproducible delivery through Docker, Jenkins, Terraform and application monitoring.
-- I value clear architecture, useful documentation and learning through practical projects.
+<p><a href="https://www.linkedin.com/in/oumaima-baghadi-874132300/"><img src="assets/linkedin-button.svg" width="145" alt="LinkedIn"></a> <a href="https://ouma-bg.github.io/"><img src="assets/portfolio-button.svg" width="145" alt="Portfolio"></a> <a href="mailto:oumaimabaghadi@gmail.com"><img src="assets/contact-button.svg" width="145" alt="Contact by email"></a></p>
 
-## Technical skills
+<br clear="right">
+<img src="assets/divider.svg" width="100%" alt="">
 
-<p>
-  <img src="assets/python.svg" height="32" width="32" alt="Python"> &nbsp;
-  <img src="assets/java.svg" height="32" width="32" alt="Java"> &nbsp;
-  <img src="assets/typescript.svg" height="32" width="32" alt="TypeScript"> &nbsp;
-  <img src="assets/react.svg" height="32" width="32" alt="React"> &nbsp;
-  <img src="assets/spring.svg" height="32" width="32" alt="Spring"> &nbsp;
-  <img src="assets/tensorflow.svg" height="32" width="32" alt="TensorFlow"> &nbsp;
-  <img src="assets/postgresql.svg" height="32" width="32" alt="PostgreSQL"> &nbsp;
-  <img src="assets/docker.svg" height="32" width="32" alt="Docker">
-</p>
+### My toolkit
 
-Technologies used in my projects; proficiency varies by tool and project.
+<table>
+<tr><td width="170"><strong>Languages</strong></td><td><img src="assets/icons/python.svg" width="27" height="27" alt="Python" title="Python"> &nbsp; <img src="assets/icons/java.svg" width="27" height="27" alt="Java" title="Java"> &nbsp; <img src="assets/icons/typescript.svg" width="27" height="27" alt="TypeScript" title="TypeScript"> &nbsp; <img src="assets/icons/javascript.svg" width="27" height="27" alt="JavaScript" title="JavaScript"><br><sub>Python · Java · TypeScript · JavaScript · PHP · Dart</sub></td></tr>
+<tr><td width="170"><strong>AI & Data</strong></td><td><img src="assets/icons/tensorflow.svg" width="27" height="27" alt="TensorFlow" title="TensorFlow"> &nbsp; <img src="assets/icons/pytorch.svg" width="27" height="27" alt="PyTorch" title="PyTorch"><br><sub>TensorFlow / Keras · RAG · Ollama · FAISS · ChromaDB</sub></td></tr>
+<tr><td width="170"><strong>Backend</strong></td><td><img src="assets/icons/fastapi.svg" width="27" height="27" alt="FastAPI" title="FastAPI"> &nbsp; <img src="assets/icons/spring.svg" width="27" height="27" alt="Spring" title="Spring"><br><sub>FastAPI · Spring Boot · Flask · Express · REST APIs</sub></td></tr>
+<tr><td width="170"><strong>Frontend & Mobile</strong></td><td><img src="assets/icons/react.svg" width="27" height="27" alt="React" title="React"> &nbsp; <img src="assets/icons/nextjs.svg" width="27" height="27" alt="Next.js" title="Next.js"> &nbsp; <img src="assets/icons/flutter.svg" width="27" height="27" alt="Flutter" title="Flutter"><br><sub>React · Next.js · Tailwind CSS · Android · Flutter</sub></td></tr>
+<tr><td width="170"><strong>Databases</strong></td><td><img src="assets/icons/postgresql.svg" width="27" height="27" alt="PostgreSQL" title="PostgreSQL"> &nbsp; <img src="assets/icons/mysql.svg" width="27" height="27" alt="MySQL" title="MySQL"><br><sub>PostgreSQL · MySQL · SQLite · JPA / Hibernate</sub></td></tr>
+<tr><td width="170"><strong>Cloud & DevOps</strong></td><td><img src="assets/icons/docker.svg" width="27" height="27" alt="Docker" title="Docker"> &nbsp; <img src="assets/icons/jenkins.svg" width="27" height="27" alt="Jenkins" title="Jenkins"> &nbsp; Terraform<br><sub>Docker · Jenkins · Terraform · AWS · Prometheus · Grafana</sub></td></tr>
+<tr><td width="170"><strong>Tools</strong></td><td><img src="assets/icons/git.svg" width="27" height="27" alt="Git" title="Git"> &nbsp; <img src="assets/icons/github.svg" width="27" height="27" alt="GitHub" title="GitHub"><br><sub>Git · GitHub Actions · Maven · OpenAPI · pytest</sub></td></tr>
+</table>
 
-| Area | Technologies |
-| --- | --- |
-| Programming languages | Python, Java, TypeScript, JavaScript, PHP, Dart |
-| AI & Data Science | TensorFlow/Keras, Streamlit, RAG, Ollama, FAISS, ChromaDB |
-| Backend | FastAPI, Spring Boot, Flask, Express, Jakarta Servlets, REST APIs |
-| Frontend | React, Next.js, HTML, CSS, Tailwind CSS, Thymeleaf |
-| Databases | PostgreSQL, MySQL, SQLite, JPA/Hibernate |
-| Cloud & DevOps | Docker, Jenkins, Terraform, AWS project infrastructure, GitHub Actions, Prometheus, Grafana |
-| Tools | Git, GitHub, Maven, OpenAPI, pytest |
+<sub>Tools used across my projects; proficiency varies with project experience.</sub>
 
-## Featured projects
+<img src="assets/divider.svg" width="100%" alt="">
 
-| Project | Focus | Implementation |
-| --- | --- | --- |
-| [Talents Associate](https://github.com/ouma-bg/talents-associate-ai-recruitment) | Recruitment workflow, CV parsing and semantic matching | FastAPI, React, PostgreSQL |
-| [Aurélia Jewelry](https://github.com/ouma-bg/aurelia-jewelry) | Jewelry storefront | TypeScript, Next.js |
-| [DevOps delivery pipeline](https://github.com/ouma-bg/mon-projet-devops) | Container build, Jenkins delivery and infrastructure as code | Flask, Docker, Jenkins, Terraform |
-| [Student REST API](https://github.com/ouma-bg/tp8-studentapi) | Academic lab: DTOs, validation and error handling | Java, Spring Boot, MySQL |
-| [Observability lab](https://github.com/ouma-bg/tp16-spring-boot-monitoring-logging) | Academic lab: application metrics and dashboards | Actuator, Prometheus, Grafana |
-| [Inventory Management](https://github.com/ouma-bg/inventory-management) | Academic project: product and user CRUD | Jakarta Servlets, JSP, Hibernate |
+### Selected work
 
-More AI and mobile project demonstrations are available on my [portfolio](https://ouma-bg.github.io/#projets). Some source repositories are private.
+<table>
+<tr><td width="50%"><a href="https://github.com/ouma-bg/talents-associate-ai-recruitment"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/talents-associate-ai-recruitment-dark.svg"><img src="assets/projects/talents-associate-ai-recruitment-light.svg" width="100%" alt="Talents Associate — view repository"></picture></a></td><td width="50%"><a href="https://github.com/ouma-bg/aurelia-jewelry"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/aurelia-jewelry-dark.svg"><img src="assets/projects/aurelia-jewelry-light.svg" width="100%" alt="Aurélia Jewelry — view repository"></picture></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/ouma-bg/mon-projet-devops"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/mon-projet-devops-dark.svg"><img src="assets/projects/mon-projet-devops-light.svg" width="100%" alt="DevOps Delivery — view repository"></picture></a></td><td width="50%"><a href="https://github.com/ouma-bg/tp8-studentapi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/tp8-studentapi-dark.svg"><img src="assets/projects/tp8-studentapi-light.svg" width="100%" alt="Student REST API — view repository"></picture></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/ouma-bg/tp16-spring-boot-monitoring-logging"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/tp16-spring-boot-monitoring-logging-dark.svg"><img src="assets/projects/tp16-spring-boot-monitoring-logging-light.svg" width="100%" alt="Observability Lab — view repository"></picture></a></td><td width="50%"><a href="https://github.com/ouma-bg/inventory-management"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/inventory-management-dark.svg"><img src="assets/projects/inventory-management-light.svg" width="100%" alt="Inventory Management — view repository"></picture></a></td></tr>
+</table>
 
-## Certifications & training
+[More AI & mobile demonstrations](https://ouma-bg.github.io/#projets) · Some source repositories are private.
 
-My [portfolio training section](https://ouma-bg.github.io/#badges) links to the original AWS training badges on Credly. These are training badges and are not presented as AWS professional certifications.
+<img src="assets/divider.svg" width="100%" alt="">
 
-## GitHub activity
+### GitHub, in numbers
 
-Explore my [repositories](https://github.com/ouma-bg?tab=repositories) and [contribution history](https://github.com/ouma-bg). Language statistics describe repository contents, rather than proficiency; this profile avoids external statistics cards that can become unavailable.
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="49%" alt="GitHub public repository, star and fork counts"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" width="49%" alt="Languages by bytes in public repositories"></picture></p>
 
-## Contact
+<sub>Real public repository data, refreshed weekly by GitHub Actions. Language share measures code volume, not proficiency.</sub>
 
-For **PFE 2027 internship opportunities**: [LinkedIn](https://www.linkedin.com/in/oumaima-baghadi-874132300/) · [Portfolio](https://ouma-bg.github.io/) · [Email](mailto:oumaimabaghadi@gmail.com).
+### Learning & connection
+
+ISIC engineering cycle **2024–2027** · [AWS training badges & credentials](https://ouma-bg.github.io/#badges)  
+Have a **PFE 2027** opportunity? [Let’s talk](mailto:oumaimabaghadi@gmail.com).
